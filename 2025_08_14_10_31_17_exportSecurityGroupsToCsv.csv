@@ -1,0 +1,2 @@
+GroupId,GroupName,VpcId,Description,OwnerId,InboundRulesCount,OutboundRulesCount,Tags
+sg-0de1ac5f1aec7a0da,default,vpc-084af71de29bd865f,default VPC security group,966753295778,2,1,
